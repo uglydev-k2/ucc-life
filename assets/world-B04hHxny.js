@@ -1,0 +1,1 @@
+var e={playerHeight:1.75,playerRadius:.35,storeyHeight:3.2,doorHeight:2.2,laneWidth:3.25,sidewalkWidth:2,curbHeight:.15,benchSeatHeight:.45};export{e as t};
