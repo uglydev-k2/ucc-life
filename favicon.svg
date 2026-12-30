@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Generic game icon (project initials). Deliberately not based on any university crest or logo. -->
+  <rect width="64" height="64" rx="14" fill="#0b1a2e"/>
+  <text x="32" y="43" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="28" font-weight="700" fill="#e8b648">UL</text>
+</svg>
